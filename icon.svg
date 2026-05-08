@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NuoRite icon">
+  <rect width="512" height="512" rx="96" fill="#151312"/>
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#9A7350" stroke-width="14" opacity=".86"/>
+  <path d="M154 202c32-54 67-80 102-80s70 26 102 80" fill="none" stroke="#EEE7DC" stroke-width="18" stroke-linecap="round"/>
+  <path d="M172 282c54 48 114 48 168 0" fill="none" stroke="#EEE7DC" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256 192v98" fill="none" stroke="#8E2F2A" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="330" r="27" fill="#D9823B"/>
+  <circle cx="256" cy="330" r="58" fill="none" stroke="#D9823B" stroke-width="8" opacity=".28"/>
+</svg>
